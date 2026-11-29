@@ -1,5 +1,5 @@
 {
-  "accessed_at": "2026-11-28",
+  "accessed_at": "2026-11-29",
   "source_mode": "live",
   "passage_count": 32,
   "sources": [
@@ -96,8 +96,8 @@
       "scheme_id": "",
       "document_type": "regulatory",
       "authority": "official",
-      "status": "failed",
-      "error": "[Errno -3] Temporary failure in name resolution"
+      "status": "ok",
+      "error": null
     },
     {
       "url": "https://www.amfiindia.com/investor",
