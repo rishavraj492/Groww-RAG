@@ -10,9 +10,9 @@
       "minimum_sip": "₹100",
       "minimum_lumpsum": "₹100",
       "minimum_additional": "₹100",
-      "nav_value": "₹234.93",
-      "nav_date": "2026-12-09",
-      "aum": "₹100,687.07 Cr",
+      "nav_value": "₹232.82",
+      "nav_date": "2026-12-10",
+      "aum": "₹109,847.79 Cr",
       "benchmark": "NIFTY Midcap 150 TRI",
       "fund_manager": "Chirag Setalvad, Bhagyesh Kagalkar, and Gopal Agrawal are the current fund managers.",
       "stamp_duty": "0.005% (from July 1st, 2020)",
@@ -21,57 +21,57 @@
         {
           "name": "Repo",
           "sector": "Unspecified",
-          "weight": "7.02%"
+          "weight": "6.04%"
         },
         {
           "name": "The Federal Bank Ltd",
           "sector": "Financial",
-          "weight": "4.31%"
-        },
-        {
-          "name": "Ipca Laboratories Ltd",
-          "sector": "Healthcare",
-          "weight": "3.47%"
+          "weight": "4.39%"
         },
         {
           "name": "AU Small Finance Bank Ltd",
           "sector": "Financial",
-          "weight": "3.47%"
-        },
-        {
-          "name": "Indian Bank",
-          "sector": "Financial",
-          "weight": "3.17%"
-        },
-        {
-          "name": "Coforge Ltd",
-          "sector": "Technology",
-          "weight": "3.17%"
+          "weight": "3.76%"
         },
         {
           "name": "Max Financial Services Ltd",
           "sector": "Financial",
-          "weight": "3.11%"
+          "weight": "3.40%"
         },
         {
           "name": "Glenmark Pharmaceuticals Ltd",
           "sector": "Healthcare",
-          "weight": "3.06%"
+          "weight": "3.39%"
+        },
+        {
+          "name": "Indian Bank",
+          "sector": "Financial",
+          "weight": "3.22%"
         },
         {
           "name": "Balkrishna Industries Ltd",
           "sector": "Consumer Discretionary",
-          "weight": "2.95%"
+          "weight": "3.16%"
+        },
+        {
+          "name": "Coforge Ltd",
+          "sector": "Technology",
+          "weight": "2.99%"
+        },
+        {
+          "name": "Ipca Laboratories Ltd",
+          "sector": "Healthcare",
+          "weight": "2.90%"
         },
         {
           "name": "Marico Ltd",
           "sector": "Consumer Staples",
-          "weight": "2.54%"
+          "weight": "2.66%"
         }
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-10",
       "sid_url": "https://www.hdfcfund.com"
     },
     {
@@ -84,9 +84,9 @@
       "minimum_sip": "₹100",
       "minimum_lumpsum": "₹100",
       "minimum_additional": "₹100",
-      "nav_value": "₹157.90",
-      "nav_date": "2026-12-09",
-      "aum": "₹38,960.36 Cr",
+      "nav_value": "₹156.53",
+      "nav_date": "2026-12-10",
+      "aum": "₹40,825.89 Cr",
       "benchmark": "BSE 250 SmallCap TRI",
       "fund_manager": "Chirag Setalvad, Gopal Agrawal, Harish Bihani, and Bhagyesh Kagalkar are the current fund managers.",
       "stamp_duty": "0.005% (from July 1st, 2020)",
@@ -95,57 +95,57 @@
         {
           "name": "Repo",
           "sector": "Unspecified",
-          "weight": "9.97%"
+          "weight": "8.99%"
         },
         {
           "name": "Firstsource Solutions Ltd",
           "sector": "Industrials",
-          "weight": "4.41%"
+          "weight": "4.00%"
         },
         {
           "name": "Aster DM Healthcare Ltd",
           "sector": "Healthcare",
-          "weight": "3.45%"
+          "weight": "3.70%"
         },
         {
           "name": "Gabriel India Ltd",
           "sector": "Consumer Discretionary",
-          "weight": "3.36%"
+          "weight": "3.41%"
         },
         {
           "name": "Bank Of Baroda",
           "sector": "Financial",
-          "weight": "2.87%"
+          "weight": "3.25%"
         },
         {
           "name": "eClerx Services Ltd",
           "sector": "Technology",
-          "weight": "2.62%"
+          "weight": "2.42%"
         },
         {
           "name": "PVR Ltd",
           "sector": "Consumer Discretionary",
-          "weight": "2.21%"
+          "weight": "2.32%"
         },
         {
           "name": "Indian Bank",
           "sector": "Financial",
-          "weight": "2.15%"
+          "weight": "2.28%"
+        },
+        {
+          "name": "Pearl Global Industries Ltd",
+          "sector": "Consumer Discretionary",
+          "weight": "2.28%"
         },
         {
           "name": "Krishna Institute Of Medical Sciences Ltd",
           "sector": "Healthcare",
-          "weight": "2.01%"
-        },
-        {
-          "name": "Eris Lifesciences Ltd",
-          "sector": "Healthcare",
-          "weight": "1.92%"
+          "weight": "2.13%"
         }
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-10",
       "sid_url": "https://www.hdfcfund.com"
     },
     {
@@ -158,9 +158,9 @@
       "minimum_sip": "₹100",
       "minimum_lumpsum": "₹100",
       "minimum_additional": "₹100",
-      "nav_value": "₹1,294.67",
-      "nav_date": "2026-12-09",
-      "aum": "₹37,466.30 Cr",
+      "nav_value": "₹1,286.27",
+      "nav_date": "2026-12-10",
+      "aum": "₹41,863.23 Cr",
       "benchmark": "NIFTY 100 TRI",
       "fund_manager": "Rahul Baijal, Bhagyesh Kagalkar, and Gopal Agrawal are the current fund managers.",
       "stamp_duty": "0.005% (from July 1st, 2020)",
@@ -169,57 +169,57 @@
         {
           "name": "ICICI Bank Ltd",
           "sector": "Financial",
-          "weight": "10.30%"
-        },
-        {
-          "name": "Bharti Airtel Ltd",
-          "sector": "Technology",
-          "weight": "7.23%"
+          "weight": "10.36%"
         },
         {
           "name": "HDFC Bank Ltd",
           "sector": "Financial",
-          "weight": "7.17%"
+          "weight": "8.09%"
+        },
+        {
+          "name": "Bharti Airtel Ltd",
+          "sector": "Technology",
+          "weight": "7.04%"
         },
         {
           "name": "Kotak Mahindra Bank Ltd",
           "sector": "Financial",
-          "weight": "6.70%"
+          "weight": "6.64%"
         },
         {
           "name": "Titan Company Ltd",
           "sector": "Consumer Discretionary",
-          "weight": "4.88%"
+          "weight": "4.64%"
         },
         {
           "name": "Torrent Pharmaceuticals Ltd",
           "sector": "Healthcare",
-          "weight": "3.92%"
+          "weight": "3.93%"
         },
         {
           "name": "Axis Bank Ltd",
           "sector": "Financial",
-          "weight": "3.48%"
-        },
-        {
-          "name": "Repo",
-          "sector": "Unspecified",
-          "weight": "3.48%"
+          "weight": "3.56%"
         },
         {
           "name": "Reliance Industries Ltd",
           "sector": "Energy & Utilities",
-          "weight": "3.12%"
+          "weight": "3.32%"
         },
         {
           "name": "Bajaj Finserv Ltd",
           "sector": "Financial",
-          "weight": "2.93%"
+          "weight": "2.96%"
+        },
+        {
+          "name": "Zomato Ltd",
+          "sector": "Technology",
+          "weight": "2.76%"
         }
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-10",
       "sid_url": "https://www.hdfcfund.com"
     },
     {
@@ -233,8 +233,8 @@
       "minimum_lumpsum": "₹100",
       "minimum_additional": "₹100",
       "nav_value": "₹25.62",
-      "nav_date": "2026-12-09",
-      "aum": "₹3,787.89 Cr",
+      "nav_date": "2026-12-10",
+      "aum": "₹3,222.10 Cr",
       "benchmark": "Domestic Price of Silver",
       "fund_manager": "Arun Agarwal and Nandita Menezes are the current fund managers.",
       "stamp_duty": "0.005% (from July 1st, 2020)",
@@ -243,22 +243,22 @@
         {
           "name": "HDFC Silver ETF Regular - Growth",
           "sector": "Unspecified",
-          "weight": "99.87%"
+          "weight": "100.20%"
         },
         {
           "name": "Repo",
           "sector": "Unspecified",
-          "weight": "0.23%"
+          "weight": "0.20%"
         },
         {
           "name": "Net Payables",
           "sector": "Unspecified",
-          "weight": "-0.10%"
+          "weight": "-0.40%"
         }
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-10",
       "sid_url": "https://www.hdfcfund.com"
     },
     {
@@ -271,8 +271,8 @@
       "minimum_sip": "₹100",
       "minimum_lumpsum": "₹100",
       "minimum_additional": "₹100",
-      "nav_value": "₹20.52",
-      "nav_date": "2026-12-09",
+      "nav_value": "₹20.36",
+      "nav_date": "2026-12-10",
       "aum": "₹19,080.08 Cr",
       "benchmark": "Nifty 500 Multicap 50:25:25 TRI",
       "fund_manager": "Amar Kalkundrikar, Gopal Agrawal, and Bhagyesh Kagalkar are the current fund managers.",
@@ -332,7 +332,7 @@
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-09",
+      "accessed_at": "2026-12-10",
       "sid_url": "https://www.hdfcfund.com"
     }
   ]
