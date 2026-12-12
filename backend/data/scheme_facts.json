@@ -71,7 +71,7 @@
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-mid-cap-fund-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-11",
+      "accessed_at": "2026-12-12",
       "sid_url": "https://www.hdfcfund.com"
     },
     {
@@ -145,7 +145,7 @@
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-small-cap-fund-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-11",
+      "accessed_at": "2026-12-12",
       "sid_url": "https://www.hdfcfund.com"
     },
     {
@@ -219,7 +219,7 @@
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-large-cap-fund-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-11",
+      "accessed_at": "2026-12-12",
       "sid_url": "https://www.hdfcfund.com"
     },
     {
@@ -258,7 +258,7 @@
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-silver-etf-fof-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-11",
+      "accessed_at": "2026-12-12",
       "sid_url": "https://www.hdfcfund.com"
     },
     {
@@ -273,41 +273,36 @@
       "minimum_additional": "₹100",
       "nav_value": "₹20.48",
       "nav_date": "2026-12-11",
-      "aum": "₹19,080.08 Cr",
+      "aum": "₹21,151.56 Cr",
       "benchmark": "Nifty 500 Multicap 50:25:25 TRI",
       "fund_manager": "Amar Kalkundrikar, Gopal Agrawal, and Bhagyesh Kagalkar are the current fund managers.",
       "stamp_duty": "0.005% (from July 1st, 2020)",
       "tax_note": "If you redeem within one year, returns are taxed at 20%. If you redeem after one year, returns exceeding Rs 1.25 lakh in a financial year are taxed at 12.5%.",
       "holdings": [
         {
-          "name": "ICICI Bank Ltd",
-          "sector": "Financial",
-          "weight": "3.96%"
-        },
-        {
           "name": "HDFC Bank Ltd",
           "sector": "Financial",
-          "weight": "3.92%"
+          "weight": "4.46%"
+        },
+        {
+          "name": "ICICI Bank Ltd",
+          "sector": "Financial",
+          "weight": "4.30%"
         },
         {
           "name": "Bharti Airtel Ltd",
           "sector": "Technology",
-          "weight": "2.59%"
-        },
-        {
-          "name": "Reliance Industries Ltd",
-          "sector": "Energy & Utilities",
-          "weight": "2.41%"
+          "weight": "2.54%"
         },
         {
           "name": "Zomato Ltd",
           "sector": "Technology",
-          "weight": "2.34%"
+          "weight": "2.35%"
         },
         {
           "name": "Axis Bank Ltd",
           "sector": "Financial",
-          "weight": "2.23%"
+          "weight": "2.22%"
         },
         {
           "name": "Kotak Mahindra Bank Ltd",
@@ -315,24 +310,29 @@
           "weight": "2.17%"
         },
         {
+          "name": "State Bank of India",
+          "sector": "Financial",
+          "weight": "2.09%"
+        },
+        {
           "name": "Britannia Industries Ltd",
           "sector": "Consumer Staples",
-          "weight": "2.02%"
+          "weight": "1.96%"
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "sector": "Energy & Utilities",
+          "weight": "1.93%"
         },
         {
           "name": "NTPC Ltd",
           "sector": "Energy & Utilities",
-          "weight": "1.82%"
-        },
-        {
-          "name": "State Bank of India",
-          "sector": "Financial",
-          "weight": "1.81%"
+          "weight": "1.74%"
         }
       ],
       "source_url": "https://groww.in/mutual-funds/hdfc-multi-cap-fund-direct-growth",
       "authority": "platform",
-      "accessed_at": "2026-12-11",
+      "accessed_at": "2026-12-12",
       "sid_url": "https://www.hdfcfund.com"
     }
   ]
