@@ -1,5 +1,5 @@
 {
-  "accessed_at": "2026-12-24",
+  "accessed_at": "2026-12-25",
   "source_mode": "live",
   "passage_count": 37,
   "sources": [
@@ -96,8 +96,8 @@
       "scheme_id": "",
       "document_type": "regulatory",
       "authority": "official",
-      "status": "ok",
-      "error": null
+      "status": "failed",
+      "error": "timeout"
     },
     {
       "url": "https://www.amfiindia.com/investor",
